@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-04T05:22:52.151Z",
+  "lastAttempt": "2026-12-05T13:31:07.732Z",
   "items": [
+    {
+      "id": "auto-1aa3b1db4c44a1c6",
+      "kind": "news",
+      "title": {
+        "ja": "日本コロムビア 2026-12-04 更新",
+        "zh": "日本哥伦比亚 2026-12-04 更新"
+      },
+      "description": {
+        "ja": "廻談詣り",
+        "zh": "廻談詣り"
+      },
+      "date": "2026-12-04",
+      "source": "https://columbia.jp/idolmaster/imasnews/261204.html",
+      "sourceName": "日本コロムビア 公式ニュース",
+      "sourceId": "columbia-news",
+      "official": true,
+      "tags": [
+        "columbia-news"
+      ],
+      "discoveredBy": "scheduled-sync",
+      "imageSource": "",
+      "previewStatus": "pending"
+    },
     {
       "id": "auto-a4f89d9b33d067a2",
       "kind": "videos",
@@ -13,7 +36,7 @@
         "ja": "",
         "zh": ""
       },
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "source": "https://www.youtube.com/watch?v=A-A3XXqokLw",
       "sourceName": "アイドルマスターチャンネル",
       "sourceId": "imas-youtube",
@@ -399,18 +422,19 @@
       "id": "cg-news",
       "name": "シンデレラガールズ 公式ニュース",
       "status": "ok",
-      "checkedAt": "2026-12-04T05:22:52.151Z",
-      "lastSuccess": "2026-12-04T05:22:52.151Z",
+      "checkedAt": "2026-12-05T13:31:07.732Z",
+      "lastSuccess": "2026-12-05T13:31:07.732Z",
       "matches": 0
     },
     {
       "id": "columbia-news",
       "name": "日本コロムビア 公式ニュース",
       "status": "ok",
-      "checkedAt": "2026-12-04T05:22:52.151Z",
-      "lastSuccess": "2026-12-04T05:22:52.151Z",
-      "matches": 8,
+      "checkedAt": "2026-12-05T13:31:07.732Z",
+      "lastSuccess": "2026-12-05T13:31:07.732Z",
+      "matches": 9,
       "imageWarnings": [
+        "auto-1aa3b1db4c44a1c6: Unrecognized thumbnail host",
         "auto-f893ac1134ea93fe: Unrecognized thumbnail host",
         "auto-ad431116c84c2710: Unrecognized thumbnail host",
         "auto-5b17c20c07978511: Unrecognized thumbnail host",
@@ -425,8 +449,8 @@
       "id": "imas-youtube",
       "name": "アイドルマスターチャンネル",
       "status": "ok",
-      "checkedAt": "2026-12-04T05:22:52.151Z",
-      "lastSuccess": "2026-12-04T05:22:52.151Z",
+      "checkedAt": "2026-12-05T13:31:07.732Z",
+      "lastSuccess": "2026-12-05T13:31:07.732Z",
       "matches": 1,
       "imageWarnings": [
         "auto-a4f89d9b33d067a2: Unrecognized thumbnail host"
@@ -436,8 +460,8 @@
       "id": "columbia-youtube",
       "name": "日本コロムビア 公式YouTube",
       "status": "ok",
-      "checkedAt": "2026-12-04T05:22:52.151Z",
-      "lastSuccess": "2026-12-04T05:22:52.151Z",
+      "checkedAt": "2026-12-05T13:31:07.732Z",
+      "lastSuccess": "2026-12-05T13:31:07.732Z",
       "matches": 7,
       "imageWarnings": [
         "auto-9e15966f59f5aa65: Unrecognized thumbnail host",
@@ -453,7 +477,7 @@
       "id": "kokoro-bilibili",
       "name": "依田こころ · Bilibili",
       "status": "manual",
-      "checkedAt": "2026-12-04T05:22:52.151Z",
+      "checkedAt": "2026-12-05T13:31:07.732Z",
       "lastSuccess": null,
       "matches": 0
     }
